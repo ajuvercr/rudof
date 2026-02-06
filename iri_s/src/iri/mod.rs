@@ -1,5 +1,6 @@
-mod iris;
 mod iri;
+mod iris;
+#[cfg(test)]
 mod test;
 mod visitor;
 
